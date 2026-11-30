@@ -33,6 +33,7 @@ sudo systemctl status firewalld
 sudo systemctl status httpd
 sudo systemctl status nginx
 ```
+Vemos que el servicio de **Nginx** esta caido.
 
 ```bash
 cat /etc/httpd/conf/httpd.conf
