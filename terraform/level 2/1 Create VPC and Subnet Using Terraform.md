@@ -36,11 +36,6 @@ Please complete the following tasks:
 ```bash
 terraform init
 ```
-# Validar
-```bash
-terraform validate
-terraform fmt
-```
 # provider.tf
 ```bash
 terraform {
@@ -154,6 +149,11 @@ output "kke_subnet_name" {
   description = "Nombre de la Subnet de prueba"
   value       = aws_subnet.main.tags.Name
 }
+```
+# Validar
+```bash
+terraform validate
+terraform fmt
 ```
 # Crear plan y ejecutar plan
 ```bash
