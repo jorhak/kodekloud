@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "b79d4fcaecc6309f",
+        "id": "fe4b7d9d3031bc9a",
         "type": "tabs",
         "children": [
           {
-            "id": "7ed6726e5dc330e2",
+            "id": "94d6aa46e24c63bc",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,7 +22,21 @@
             }
           },
           {
-            "id": "1f5293d04ffcbe48",
+            "id": "0928cf5fe280fac4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "terraform/level 2/3 Replace Existing EC2 Instance via Terraform.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "3 Replace Existing EC2 Instance via Terraform"
+            }
+          },
+          {
+            "id": "f43b6a2d0a6769db",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -33,34 +47,6 @@
               },
               "icon": "lucide-file",
               "title": "2 Launch EC2 in Private VPC Subnet Using Terraform"
-            }
-          },
-          {
-            "id": "118fdc5a73619f8c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "100daysdevops/diamond/Day 98 - Launch EC2 in Private VPC Subnet Using Terraform.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Day 98 - Launch EC2 in Private VPC Subnet Using Terraform"
-            }
-          },
-          {
-            "id": "5f4d9eb232cb56ca",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "terraform/level 2/1 Create VPC and Subnet Using Terraform.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1 Create VPC and Subnet Using Terraform"
             }
           }
         ],
@@ -229,12 +215,15 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "1f5293d04ffcbe48",
+  "active": "beb41c24ac7ac4b0",
   "lastOpenFiles": [
-    "terraform/level 2/1 Create VPC and Subnet Using Terraform.md",
     "terraform/level 2/2 Launch EC2 in Private VPC Subnet Using Terraform.md",
-    "100daysdevops/diamond/Day 98 - Launch EC2 in Private VPC Subnet Using Terraform.md",
+    "terraform/level 2/3 Replace Existing EC2 Instance via Terraform.md",
     "terraform/level 2/terraform level 2.md",
+    "awsUserGroup/game.md",
+    "terraform/level 2/1 Create VPC and Subnet Using Terraform.md",
+    "100daysdevops/diamond/Day 98 - Launch EC2 in Private VPC Subnet Using Terraform.md",
+    "Maraton de datos e AI/maraton.md",
     "linux/keepass.md",
     "terraform/level 2",
     "linux/kodekloud linux/level 2/24 Application Security.md",
@@ -244,7 +233,6 @@
     "linux/montar toshiba.md",
     "linux/linux.md",
     "linux/kodekloud linux/level 2/23 Linux LogRotate.md",
-    "Maraton de datos e AI/maraton.md",
     "linux/kodekloud linux/level 2/22 Linux GPG Encryption.md",
     "100daysdevops/diamond/diamond.md",
     "100daysdevops/gold/gold.md",
@@ -256,8 +244,6 @@
     "100daysofcloudAZURE/Conectar desde contenedor.md",
     "linux/kodekloud linux/level 2/17 Haproxy LBR Troubleshooting.md",
     "linux/kodekloud linux/level 2/18 MariaDB Troubleshooting.md",
-    "linux/kodekloud linux/level 2/16 Install and Configure HaProxy LBR.md",
-    "linux/kodekloud linux/level 2/4 Linux String Substitute (sed).md",
     "100daysofMLOps/silver",
     "Maraton de datos e AI",
     "awsUserGroup",
