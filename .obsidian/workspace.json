@@ -13,6 +13,40 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "terraform/level 2/terraform level 2.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "terraform level 2"
+            }
+          },
+          {
+            "id": "95036940fe556bb0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "terraform/level 2/10 Grant EC2 Access to S3 Bucket Using Terraform.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "10 Grant EC2 Access to S3 Bucket Using Terraform"
+            }
+          },
+          {
+            "id": "ef48f5c6b5f98ea9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "terraform/level 2/9 Prevent S3 Bucket Deletion via Terraform.md",
                 "mode": "source",
                 "source": false,
@@ -24,7 +58,8 @@
               "title": "9 Prevent S3 Bucket Deletion via Terraform"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -189,19 +224,20 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "bf2c80f8a2920226",
+  "active": "95036940fe556bb0",
   "lastOpenFiles": [
-    "terraform/level 2/terraform level 2.md",
     "terraform/level 2/9 Prevent S3 Bucket Deletion via Terraform.md",
+    "terraform/level 2/10 Grant EC2 Access to S3 Bucket Using Terraform.md",
     "terraform/level 2/8 Sync Data to S3 Bucket with Terraform.md",
+    "terraform/level 2/4 Deploy Multiple EC2 Instances with Terraform.md",
+    "terraform/level 2/5 Associate Elastic IP with EC2 Instance Using Terraform.md",
+    "terraform/level 2/6 Launch EC2 Instance from Custom AMI Using Terraform.md",
+    "terraform/level 2/terraform level 2.md",
     "100daysofcloudAWS/Day 23 - Data Migration Between S3 Buckets Using AWS CLI.md",
     "terraform/level 2/7 Stream Kinesis Data to CloudWatch Using Terraform.md",
-    "terraform/level 2/5 Associate Elastic IP with EC2 Instance Using Terraform.md",
     "100daysofcloudAWS/100 days of cloud AWS.md",
     "terraform/level 2/lazygit",
     "terraform/level 2/lazygit.tar.gz",
-    "terraform/level 2/6 Launch EC2 Instance from Custom AMI Using Terraform.md",
-    "terraform/level 2/4 Deploy Multiple EC2 Instances with Terraform.md",
     "100daysdevops/diamond/Day 100 - Create and Configure Alarm Using CloudWatch Using Terraform.md",
     "terraform/level 2/3 Replace Existing EC2 Instance via Terraform.md",
     "4 Deploy Multiple EC2 Instances with Terraform.md",
@@ -219,7 +255,6 @@
     "linux/montar toshiba.md",
     "linux/linux.md",
     "linux/kodekloud linux/level 2/23 Linux LogRotate.md",
-    "linux/kodekloud linux/level 2/22 Linux GPG Encryption.md",
     "100daysofMLOps/silver",
     "Maraton de datos e AI",
     "awsUserGroup",
