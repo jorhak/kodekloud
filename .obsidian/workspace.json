@@ -25,7 +25,24 @@
             }
           },
           {
-            "id": "95036940fe556bb0",
+            "id": "993ba0e7cfe8aa0d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "terraform/level 2/11 Implement S3 Lifecycle Management Policy Using Terraform.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "11 Implement S3 Lifecycle Management Policy Using Terraform"
+            }
+          },
+          {
+            "id": "6fcd0900ed24a6e5",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -39,23 +56,6 @@
               },
               "icon": "lucide-file",
               "title": "10 Grant EC2 Access to S3 Bucket Using Terraform"
-            }
-          },
-          {
-            "id": "ef48f5c6b5f98ea9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "terraform/level 2/9 Prevent S3 Bucket Deletion via Terraform.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "9 Prevent S3 Bucket Deletion via Terraform"
             }
           }
         ],
@@ -118,7 +118,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.3515625
+    "width": 389.3515625,
+    "collapsed": true
   },
   "right": {
     "id": "95f693744e060715",
@@ -224,15 +225,16 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "95036940fe556bb0",
+  "active": "993ba0e7cfe8aa0d",
   "lastOpenFiles": [
-    "terraform/level 2/9 Prevent S3 Bucket Deletion via Terraform.md",
     "terraform/level 2/10 Grant EC2 Access to S3 Bucket Using Terraform.md",
+    "terraform/level 2/11 Implement S3 Lifecycle Management Policy Using Terraform.md",
+    "terraform/level 2/terraform level 2.md",
+    "terraform/level 2/9 Prevent S3 Bucket Deletion via Terraform.md",
     "terraform/level 2/8 Sync Data to S3 Bucket with Terraform.md",
     "terraform/level 2/4 Deploy Multiple EC2 Instances with Terraform.md",
     "terraform/level 2/5 Associate Elastic IP with EC2 Instance Using Terraform.md",
     "terraform/level 2/6 Launch EC2 Instance from Custom AMI Using Terraform.md",
-    "terraform/level 2/terraform level 2.md",
     "100daysofcloudAWS/Day 23 - Data Migration Between S3 Buckets Using AWS CLI.md",
     "terraform/level 2/7 Stream Kinesis Data to CloudWatch Using Terraform.md",
     "100daysofcloudAWS/100 days of cloud AWS.md",
@@ -254,7 +256,6 @@
     "linux/Terminal CPU, RAM, MOTHERBOARD.md",
     "linux/montar toshiba.md",
     "linux/linux.md",
-    "linux/kodekloud linux/level 2/23 Linux LogRotate.md",
     "100daysofMLOps/silver",
     "Maraton de datos e AI",
     "awsUserGroup",
